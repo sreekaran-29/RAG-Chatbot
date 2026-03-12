@@ -1,0 +1,39 @@
+
+.topcontent{
+  margin-left: 254px !important;
+}
+.blight{
+  background-color: white !important;
+}
+.bgtext{
+  color: rgb(28, 61, 92) !important;
+}
+nav li:hover{
+  background-color: blanchedalmond;
+}
+.textsize{
+  font-size: 1rem !important;
+}
+@media (min-width: 992px) {
+  .content {
+    margin-left: 250px;
+  }
+}
+
+@media (max-width: 992px) {
+  .topcontent {
+    margin : 0px !important;
+  }
+  .blight{
+    background-color: rgb(38, 69, 98)!important;
+  }
+  .bgtext{
+    color: white !important;
+  }
+}
+
+@media (max-width : 1500px){
+  .textsize{
+    font-size: 14px !important;
+  }
+}
